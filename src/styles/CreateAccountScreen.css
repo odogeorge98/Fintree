@@ -1,0 +1,321 @@
+/* CreateAccountScreen.css */
+:root {
+  --green-light: #07972B;
+  --green-dark: #02310E;
+  --muted: #7f8c8d;
+  --input-height: 58px;
+  --gap: 18px;
+}
+
+.create-account-screen {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #10210f;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+}
+
+.back-button img {
+  width: 28px;
+  height: 28px;
+}
+
+.create-account-content {
+  width: 100%;
+  max-width: 480px;
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.create-account-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.create-account-title {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 800;
+  color: #131313;
+  text-align: center;
+}
+
+.create-account-subtitle {
+  margin: 0 0 40px;
+  font-size: 18px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.create-account-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+  border-radius: 14px;
+  padding: 0 18px;
+  height: var(--input-height);
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.password-group {
+  padding-right: 60px;
+}
+
+.input-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 14px;
+  opacity: 0.85;
+}
+
+.input-group input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 18px;
+  color: #1b1b1b;
+  height: 100%;
+}
+
+.input-group input::placeholder {
+  color: #888;
+  font-size: 16px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.password-toggle img {
+  width: 24px;
+  height: 24px;
+}
+
+.create-account-btn {
+  width: 100%;
+  height: var(--input-height);
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(180deg, var(--green-light), var(--green-dark));
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(7,151,43,0.18);
+  transition: transform .12s ease, box-shadow .12s ease;
+  margin-top: 12px;
+}
+
+.create-account-btn:active {
+  transform: translateY(1px);
+}
+
+.create-account-btn:focus {
+  outline: none;
+  box-shadow: 0 10px 30px rgba(7,151,43,0.22);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 25px 0;
+  width: 100%;
+  max-width: 350px;
+}
+
+.divider .line {
+  height: 1px;
+  background: rgba(0,0,0,0.1);
+  flex: 1;
+  border-radius: 2px;
+}
+
+.divider .or {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 350px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+  height: 55px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.1);
+  background: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  color: #222;
+  padding: 0 18px;
+  transition: background-color 0.2s;
+}
+
+.social-btn:hover {
+  background-color: #f9f9f9;
+}
+
+.social-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.login-redirect {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.login-redirect button {
+  background: transparent;
+  border: none;
+  color: var(--green-light);
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.login-redirect button:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .create-account-content {
+    padding: 50px 20px;
+  }
+  
+  .back-button {
+    top: 20px;
+    left: 20px;
+  }
+  
+  .back-button img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .create-account-logo {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 16px;
+  }
+  
+  .create-account-title {
+    font-size: 28px;
+  }
+  
+  .create-account-subtitle {
+    font-size: 16px;
+    margin-bottom: 35px;
+  }
+  
+  .input-group {
+    height: 54px;
+  }
+  
+  .input-icon {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .password-toggle {
+    right: 14px;
+  }
+  
+  .password-toggle img {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .create-account-btn {
+    height: 54px;
+  }
+  
+  .social-btn {
+    height: 52px;
+  }
+}
+
+/* Desktop specific styles */
+@media (min-width: 768px) {
+  .create-account-content {
+    padding: 70px 50px;
+    max-width: 520px;
+  }
+  
+  .create-account-logo {
+    width: 140px;
+    height: 140px;
+    margin-bottom: 25px;
+  }
+  
+  .create-account-title {
+    font-size: 36px;
+  }
+  
+  .create-account-subtitle {
+    font-size: 20px;
+    margin-bottom: 45px;
+  }
+  
+  .input-group input {
+    font-size: 19px;
+  }
+}

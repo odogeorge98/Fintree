@@ -1,0 +1,379 @@
+/* LoginScreen.css */
+:root {
+  --green-light: #07972B;
+  --green-dark: #02310E;
+  --muted: #7f8c8d;
+  --input-height: 58px; /* Increased height */
+  --gap: 18px; /* Increased gap */
+}
+
+/* Full-screen container */
+.login-screen {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #10210f;
+  position: relative;
+}
+
+/* Back button */
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+}
+
+.back-button img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Content container */
+.login-content {
+  width: 100%;
+  max-width: 480px; /* Increased max-width */
+  padding: 60px 30px; /* Increased padding */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* logo - made bigger */
+.login-logo {
+  width: 120px; /* Increased size */
+  height: 120px; /* Increased size */
+  object-fit: contain;
+  margin-bottom: 30px; /* Increased margin */
+}
+
+/* title + subtitle - made bigger */
+.login-title {
+  margin: 0 0 12px;
+  font-size: 32px; /* Increased font size */
+  font-weight: 800; /* Bolder */
+  color: #131313;
+  text-align: center;
+}
+
+.login-subtitle {
+  margin: 0 0 40px; /* Increased margin */
+  font-size: 18px; /* Increased font size */
+  color: var(--muted);
+  text-align: center;
+}
+
+/* form layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  margin-bottom: 30px; /* Increased margin */
+  width: 100%;
+}
+
+/* wrapper for inputs with icon */
+.input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+  border-radius: 14px; /* Slightly larger radius */
+  padding: 0 18px; /* Increased padding */
+  height: var(--input-height);
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+/* ERROR state for the input wrapper (password) */
+.input-wrap.input-error {
+  border-color: #e74c3c;
+  box-shadow: 0 6px 18px rgba(231,76,60,0.08);
+}
+
+/* icon left inside input */
+.input-icon {
+  width: 24px; /* Increased size */
+  height: 24px; /* Increased size */
+  margin-right: 14px; /* Increased margin */
+  opacity: 0.85;
+}
+
+/* input element styling */
+.input-wrap input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 18px; /* Increased font size */
+  color: #1b1b1b;
+  height: 100%;
+}
+
+.input-wrap input::placeholder {
+  color: #888;
+  font-size: 16px; /* Increased placeholder size */
+}
+
+/* password row extra controls */
+.password-wrap {
+  position: relative;
+  padding-right: 70px; /* Increased padding */
+}
+
+/* password toggle button */
+.password-toggle {
+  position: absolute;
+  right: 18px; /* Increased padding */
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 8px; /* Increased padding */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.password-toggle img {
+  width: 24px; /* Increased size */
+  height: 24px; /* Increased size */
+}
+
+/* main login button */
+.login-button {
+  width: 100%;
+  height: var(--input-height);
+  border-radius: 14px; /* Slightly larger radius */
+  border: none;
+  background: linear-gradient(180deg, var(--green-light), var(--green-dark));
+  color: #fff;
+  font-size: 18px; /* Increased font size */
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(7,151,43,0.18);
+  transition: transform .12s ease, box-shadow .12s ease;
+  margin-top: 12px; /* Increased margin */
+}
+
+.login-button:active {
+  transform: translateY(1px);
+}
+
+.login-button:focus {
+  outline: none;
+  box-shadow: 0 10px 30px rgba(7,151,43,0.22);
+}
+
+/* divider (line - Or - line) */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 14px; /* Increased gap */
+  margin: 25px 0; /* Increased margin */
+  width: 100%;
+  max-width: 350px; /* Increased max-width */
+}
+
+.divider .line {
+  height: 1px;
+  background: rgba(0,0,0,0.1);
+  flex: 1;
+  border-radius: 2px;
+}
+
+.divider .or {
+  font-size: 16px; /* Increased font size */
+  color: var(--muted);
+}
+
+/* social buttons */
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 14px; /* Increased gap */
+  margin-bottom: 30px; /* Increased margin */
+  width: 100%;
+  max-width: 350px; /* Increased max-width */
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px; /* Increased gap */
+  justify-content: center;
+  height: 55px; /* Increased height */
+  border-radius: 14px; /* Slightly larger radius */
+  border: 1px solid rgba(0,0,0,0.1);
+  background: #fff;
+  cursor: pointer;
+  font-size: 16px; /* Increased font size */
+  color: #222;
+  padding: 0 18px; /* Increased padding */
+  transition: background-color 0.2s;
+}
+
+.social-btn:hover {
+  background-color: #f9f9f9;
+}
+
+.social-btn img {
+  width: 24px; /* Increased size */
+  height: 24px; /* Increased size */
+}
+
+.social-btn.outline {
+  background: transparent;
+}
+
+/* footer signup row */
+.signup-row {
+  display: flex;
+  gap: 10px; /* Increased gap */
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px; /* Increased margin */
+  font-size: 17px; /* Increased font size */
+  color: var(--muted);
+}
+
+.signup-link {
+  background: transparent;
+  border: none;
+  color: var(--green-light);
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 17px; /* Increased font size */
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* error text shown below the password input */
+.error-text {
+  color: #e74c3c;
+  font-size: 15px; /* Increased font size */
+  margin-top: -6px;
+  margin-bottom: 6px;
+  padding-left: 18px; /* Increased padding */
+  text-align: left;
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .login-content {
+    padding: 50px 20px; /* Adjusted padding */
+  }
+  
+  .back-button {
+    top: 20px;
+    left: 20px;
+  }
+  
+  .back-button img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .login-logo {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 25px;
+  }
+  
+  .login-title {
+    font-size: 28px;
+  }
+  
+  .login-subtitle {
+    font-size: 16px;
+    margin-bottom: 35px;
+  }
+  
+  .input-wrap {
+    height: 54px;
+  }
+  
+  .input-icon {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .login-button {
+    height: 54px;
+  }
+  
+  .social-btn {
+    height: 52px;
+  }
+}
+
+/* Desktop specific styles */
+@media (min-width: 768px) {
+  .login-content {
+    padding: 70px 50px; /* Increased padding */
+    max-width: 520px; /* Increased max-width */
+  }
+  
+  .login-logo {
+    width: 140px; /* Increased size */
+    height: 140px; /* Increased size */
+    margin-bottom: 35px; /* Increased margin */
+  }
+  
+  .login-title {
+    font-size: 36px; /* Increased font size */
+  }
+  
+  .login-subtitle {
+    font-size: 20px; /* Increased font size */
+    margin-bottom: 45px; /* Increased margin */
+  }
+  
+  .input-wrap input {
+    font-size: 19px; /* Slightly larger font */
+  }
+}
+
+/* Add these styles to your LoginScreen.css */
+
+.password-container {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.forgot-password-link {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  background: transparent;
+  border: none;
+  color: #07972B;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+/* Adjust the error text position */
+.error-text {
+  margin-top: 30px; /* Increased to account for the forgot password link */
+}
