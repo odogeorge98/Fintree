@@ -25,14 +25,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onNavigate }) => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    // simple validation example: require password length >= 6
-    if (!password || password.length < 6) {
-      setPasswordError('Password must be at least 6 characters.');
-      return;
-    }
-
-    // clear any error and continue
-    setPasswordError('');
+    // Bypass validation and navigate to home regardless of input
     onNavigate('home' as ScreenType);
   };
 

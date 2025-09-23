@@ -7,9 +7,10 @@ import CreateAccountScreen from './components/CreateAccountScreen';
 import ForgotPasswordScreen from './components/ForgotPasswordScreen';
 import OTPScreen from './components/OTPScreen';
 import NewPasswordScreen from './components/NewPasswordScreen';
+import Dashboard from './components/DashboardPage'; // Import the Dashboard component
 import './styles/App.css';
 
-export type ScreenType = 'onboarding1' | 'onboarding2' | 'onboarding3' | 'login' | 'create' | 'forgotPassword' | 'otp' | 'newPassword';
+export type ScreenType = 'onboarding1' | 'onboarding2' | 'onboarding3' | 'login' | 'create' | 'forgotPassword' | 'otp' | 'newPassword' | 'home';
 
 const App: React.FC = () => {
   const [currentScreen, setCurrentScreen] = useState<ScreenType>('onboarding1');
@@ -32,6 +33,8 @@ const App: React.FC = () => {
         return <OTPScreen onNavigate={setCurrentScreen} />;
       case 'newPassword':
         return <NewPasswordScreen onNavigate={setCurrentScreen} />;
+      case 'home':
+        return <Dashboard />; // Render the Dashboard component for the 'home' screen
       default:
         return <OnboardingScreen1 onNavigate={setCurrentScreen} />;
     }
